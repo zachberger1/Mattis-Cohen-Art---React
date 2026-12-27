@@ -4,20 +4,32 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "Mattis Cohen Art | Handmade Copper Menorahs",
+    default: "Mattis Cohen Art | Handmade Copper Art",
     template: "%s | Mattis Cohen Art",
   },
   description:
-    "Discover handmade copper menorahs, unique sculptures, artistic vases, and bespoke creations by Jerusalem artist Mattis Cohen.",
+    "Discover Natan HaKatan and the unique handmade copper menorahs, sculptures, artistic vases, and bespoke creations by Jerusalem artist Mattis Cohen.",
+
   metadataBase: new URL("https://mattiscohenart.com"),
+
   openGraph: {
-    title: "Mattis Cohen Art",
+    title: "Mattis Cohen Art | Natan HaKatan",
     description:
-      "Unique handmade copper art and distinctive menorah designs by Jerusalem artist Mattis Cohen.",
+      "Discover Natan HaKatan, handmade copper art, distinctive menorah designs, sculptures, and unique creations by Jerusalem artist Mattis Cohen.",
     url: "https://mattiscohenart.com",
     siteName: "Mattis Cohen Art",
     type: "website",
   },
+
+  keywords: [
+    "Mattis Cohen",
+    "Mattis Cohen Art",
+    "Natan HaKatan",
+    "Natan Hakatán",
+    "Handmade Copper Art",
+    "Copper Menorahs",
+    "Jerusalem Artist",
+  ],
 };
 
 export default function RootLayout({

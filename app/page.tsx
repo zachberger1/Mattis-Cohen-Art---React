@@ -64,6 +64,11 @@ export default function HomePage() {
           <Link href="/Form.html" className="nav-link nav-contact">
             Contact
           </Link>
+          <Link href={instagramUrl} className="nav-link ">
+            <img src="/assets/instagram.png" alt="Instagram" width={24} height={24} className="object-contain text-black" />
+         
+
+          </Link>
         </nav>
       </header>
 
